@@ -1,5 +1,5 @@
 # Sample State
-
+```javascript
 {
   entities: {
     interests: {
@@ -34,3 +34,4 @@
     }
   }
 }
+```
